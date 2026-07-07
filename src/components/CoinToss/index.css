@@ -1,0 +1,77 @@
+/* index.css */
+
+.bg-container {
+  background: linear-gradient(to right, #f9d423, #fbb034);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  background-color: #ffffff;
+  width: 90%;
+  max-width: 450px;
+  border-radius: 16px;
+  padding: 40px 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+}
+
+.heading {
+  color: #a35200;
+  font-size: 42px;
+  font-family: 'Roboto';
+  margin-bottom: 10px;
+}
+
+.para {
+  color: #334155;
+  font-size: 22px;
+  font-family: 'Roboto';
+  margin-bottom: 25px;
+}
+
+.image {
+  width: 220px;
+  height: 220px;
+  margin-bottom: 25px;
+}
+
+.button {
+  background-color: #f9d423;
+  color: #a35200;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 22px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  font-family: 'Roboto';
+  margin-bottom: 30px;
+}
+
+.button:hover {
+  background-color: #fbb034;
+}
+
+.last {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  width: 100%;
+}
+
+.total,
+.head,
+.tail {
+  color: #475569;
+  font-size: 18px;
+  font-family: 'Roboto';
+  font-weight: 500;
+}
